@@ -13,4 +13,4 @@ phases:
   build:
     commands:
       - echo "Running tests..."
-      - uv run pytest tests/
+      - uv run pytest
